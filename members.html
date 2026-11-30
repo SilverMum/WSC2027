@@ -2,34 +2,45 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
-    <title>Windsor Sportsmen’s Club</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Members | Windsor Sportsmen's Club</title>
+
+    <meta name="description"
+          content="Meet the executive, directors, life members and honourary members of Windsor Sportsmen's Club.">
+
+
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/member.css">
 
     <!-- =========================================================
-         PAGE STYLESHEETS
+         PAGE FONTS — MATCHING TRAP & SKEET
     ========================================================== -->
-    <link rel="stylesheet" href="styles/nav.css">
-    <link rel="stylesheet" href="styles/member.css">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@500;600;700;800&display=swap"
+          rel="stylesheet">
+
 </head>
 
 <body class="members-bg">
 
 <!-- =========================================================
-     NAVIGATION (DIRECTLY INCLUDED)
+     NAVIGATION — SHARED SITE NAVIGATION
 ========================================================= -->
+
 <header>
     <nav class="main-nav">
 
-        <!-- LOGO -->
         <div class="logo">
             <img src="images/WINDSOR SPORTSMANS REMAKE.png"
-                 alt="Windsor Sportsmen’s Club Logo">
+                 alt="Windsor Sportsmen's Club Logo">
         </div>
 
         <div class="nav-spacer"></div>
 
-        <!-- NAV LINKS -->
         <ul class="nav-links">
 
             <li><a href="index.html">Home</a></li>
@@ -42,31 +53,26 @@
                 <a href="#">Activities ▾</a>
 
                 <ul class="dropdown-menu">
-
-                    <li><a href="trap-skeet.html">Trap & Skeet</a></li>
+                    <li><a href="trap-skeet.html">Trap &amp; Skeet</a></li>
                     <li><a href="archery.html">Archery</a></li>
                     <li><a href="air-rifle.html">Air Rifle</a></li>
-                    
+
                     <li>
                         <a href="KnifeAxe.html" class="knifeaxe-link">
-                            Knife & Axe<br>
+                            Knife &amp; Axe<br>
                             <span class="knifeaxe-sub">Throwing</span>
                         </a>
                     </li>
-
                 </ul>
             </li>
 
-             <!-- MORE DROPDOWN -->
+            <!-- MORE DROPDOWN -->
             <li class="dropdown">
                 <a href="#">More ▾</a>
 
                 <ul class="dropdown-menu">
-
-                    <li><a href="ofha.html">OFHA</a></li>
-                    <li><a href="cheese-cracker.html">Cheese & Cracker</a></li>                
+                    <li><a href="ofha.html">OFAH</a></li>
                     <li><a href="members.html">Members</a></li>
-
                 </ul>
             </li>
 
@@ -74,183 +80,276 @@
     </nav>
 </header>
 
-<section style="height: 160px;"></section>
+<!-- =========================================================
+     MAIN PAGE CONTENT
+========================================================= -->
 
-<main>
+<main id="members-page">
 
-<!-- ⭐ PLEDGE BLOCK -->
-<section class="pledge-block">
+    <!-- =====================================================
+         CONSERVATION PLEDGE
+    ====================================================== -->
 
-    <div class="pledge-wood">
-        <div class="pledge-screw tl"></div>
-        <div class="pledge-screw tr"></div>
-        <div class="pledge-screw bl"></div>
-        <div class="pledge-screw br"></div>
+    <section class="pledge-block" aria-labelledby="pledge-heading">
 
-        <div class="pledge-glass">
-            <h2 class="pledge-title">CONSERVATION PLEDGE</h2>
+        <div class="pledge-wood">
 
-            <p class="pledge-text">
-                I give my pledge as a Canadian, to save and faithfully defend from waste,
-                the natural resources of my country, its air, soil and minerals, its waters,
-                forests and wildlife.
+            <!-- Decorative brass screws -->
+            <div class="pledge-screw tl"></div>
+            <div class="pledge-screw tr"></div>
+            <div class="pledge-screw bl"></div>
+            <div class="pledge-screw br"></div>
+
+            <div class="pledge-glass">
+
+                <p class="members-kicker">
+                    WINDSOR SPORTSMEN'S CLUB
+                </p>
+
+                <h2 class="pledge-title" id="pledge-heading">
+                    CONSERVATION PLEDGE
+                </h2>
+
+                <div class="members-gold-rule"></div>
+
+                <p class="pledge-text">
+                    I give my pledge as a Canadian, to save and faithfully defend from waste,
+                    the natural resources of my country, its air, soil and minerals, its waters,
+                    forests and wildlife.
+                </p>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+         MEMBERS SECTION — WOOD BACKING BOARD
+    ====================================================== -->
+
+    <section class="wood-back-card" aria-labelledby="members-heading">
+
+        <!-- Decorative brass screws -->
+        <div class="wood-screw tl"></div>
+        <div class="wood-screw tr"></div>
+        <div class="wood-screw bl"></div>
+        <div class="wood-screw br"></div>
+
+
+        <!-- MAIN SECTION HEADING -->
+        <div class="members-section-heading">
+
+            <p class="members-kicker">
+                HONOURING THE PEOPLE WHO MAKE OUR CLUB
             </p>
-        </div>
-    </div>
 
-</section>
+            <h1 class="section-title" id="members-heading">
+                MEMBERS
+            </h1>
 
-<!-- ⭐ MEMBERS SECTION -->
-<section class="wood-back-card">
+            <div class="members-heading-rule"></div>
 
-    <!-- Bottom screws added -->
-    <div class="wood-screw tl"></div>
-    <div class="wood-screw tr"></div>
-    <div class="wood-screw bl"></div>
-    <div class="wood-screw br"></div>
-
-
-    <h2 class="section-title" style="text-align:center; font-weight:800; text-decoration:underline; color:#3a1f0a;">
-        Members
-    </h2>
-
-    <div class="members-grid">
-
-        <!-- ⭐ EXECUTIVE -->
-        <div class="top-card">
-
-            <!-- Bottom screws added -->
-            <div class="card-screw bl"></div>
-            <div class="card-screw br"></div>
-
-            <h3 class="members-title">Windsor Sportsmen's Club Executive</h3>
-
-            <div class="nameplate-list">
-
-                <div class="nameplate">
-                    <span>PRESIDENT — MARK REAUME</span>
-                </div>
-
-                <div class="nameplate">
-                    <span>1ST VICE PRESIDENT — MAX MATTHEWS</span>
-                </div>
-
-                <div class="nameplate">
-                    <span>2ND VICE PRESIDENT — ADAM VELDHUIS</span>
-                </div>
-
-                <div class="nameplate">
-                    <span>SECRETARY — RICK MAHONEY</span>
-                </div>
-
-                <div class="nameplate">
-                    <span>TREASURER — PETE FETTES</span>
-                </div>
-
-            </div>
         </div>
 
-        <!-- ⭐ DIRECTORS -->
-        <div class="top-card">
+        <!-- =================================================
+             MEMBER PLAQUES
+        ================================================== -->
 
-            <!-- Bottom screws added -->
-            <div class="card-screw bl"></div>
-            <div class="card-screw br"></div>
+        <div class="members-grid">
 
-            <h3 class="members-title">Directors</h3>
+            <!-- =============================================
+                 EXECUTIVE
+            ============================================== -->
 
-            <p class="members-subtitle">2026</p>
-            <div class="nameplate-list">
+            <article class="top-card">
 
-                <div class="nameplate"><span>MARK DELOYDE</span></div>
-                <div class="nameplate"><span>RICK MAHONEY</span></div>
-                <div class="nameplate"><span>MAX MATTHEWS</span></div>
-                <div class="nameplate"><span>LEN MENARD</span></div>
-                <div class="nameplate"><span>ADAM VELDHUIS</span></div>
+                <div class="card-screw bl"></div>
+                <div class="card-screw br"></div>
 
-            </div>
+                <div class="member-card-heading">
+                    <p class="member-card-kicker">
+                        CLUB LEADERSHIP
+                    </p>
 
-            <p class="members-subtitle">2027</p>
-            <div class="nameplate-list">
+                    <h2 class="members-title">
+                        Windsor Sportsmen's Club Executive
+                    </h2>
 
-                <div class="nameplate"><span>MARK REAUME</span></div>
-                <div class="nameplate"><span>TOM HARSHAW</span></div>
-                <div class="nameplate"><span>PETE FETTES</span></div>
-                <div class="nameplate"><span>MARDEE GAGNON</span></div>
-                <div class="nameplate"><span>BERNIE BISSONNETTE</span></div>
+                    <div class="member-card-rule"></div>
+                </div>
 
-            </div>
+                <div class="nameplate-list">
+
+                    <div class="nameplate">
+                        <span>PRESIDENT — MARK REAUME</span>
+                    </div>
+
+                    <div class="nameplate">
+                        <span>1ST VICE PRESIDENT — MAX MATTHEWS</span>
+                    </div>
+
+                    <div class="nameplate">
+                        <span>2ND VICE PRESIDENT — ADAM VELDHUIS</span>
+                    </div>
+
+                    <div class="nameplate">
+                        <span>SECRETARY — RICK MAHONEY</span>
+                    </div>
+
+                    <div class="nameplate">
+                        <span>TREASURER — PETE FETTES</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- =============================================
+                 DIRECTORS
+            ============================================== -->
+
+            <article class="top-card">
+
+                <div class="card-screw bl"></div>
+                <div class="card-screw br"></div>
+
+                <div class="member-card-heading">
+                    <p class="member-card-kicker">
+                        BOARD OF DIRECTORS
+                    </p>
+
+                    <h2 class="members-title">
+                        Directors
+                    </h2>
+
+                    <div class="member-card-rule"></div>
+                </div>
+
+
+                <h3 class="members-subtitle">2026</h3>
+
+                <div class="nameplate-list">
+
+                    <div class="nameplate"><span>MARK DELOYDE</span></div>
+                    <div class="nameplate"><span>RICK MAHONEY</span></div>
+                    <div class="nameplate"><span>MAX MATTHEWS</span></div>
+                    <div class="nameplate"><span>LEN MENARD</span></div>
+                    <div class="nameplate"><span>ADAM VELDHUIS</span></div>
+
+                </div>
+
+
+                <h3 class="members-subtitle">2027</h3>
+
+                <div class="nameplate-list">
+
+                    <div class="nameplate"><span>MARK REAUME</span></div>
+                    <div class="nameplate"><span>TOM HARSHAW</span></div>
+                    <div class="nameplate"><span>PETE FETTES</span></div>
+                    <div class="nameplate"><span>MARDEE GAGNON</span></div>
+                    <div class="nameplate"><span>BERNIE BISSONNETTE</span></div>
+
+                </div>
+
+            </article>
+
+            <!-- =============================================
+                 LIFE MEMBERS
+            ============================================== -->
+
+            <article class="top-card">
+
+                <div class="card-screw bl"></div>
+                <div class="card-screw br"></div>
+
+                <div class="member-card-heading">
+                    <p class="member-card-kicker">
+                        RECOGNITION &amp; APPRECIATION
+                    </p>
+
+                    <h2 class="members-title">
+                        Life Members
+                    </h2>
+
+                    <div class="member-card-rule"></div>
+                </div>
+
+                <div class="nameplate-list">
+
+                    <div class="nameplate"><span>ART BELANGER</span></div>
+                    <div class="nameplate"><span>LARRY LENG</span></div>
+                    <div class="nameplate"><span>RON MASSE</span></div>
+                    <div class="nameplate"><span>MIKE MIEHLS</span></div>
+                    <div class="nameplate"><span>MARK REAUME</span></div>
+                    <div class="nameplate"><span>GREG ROSSYAN</span></div>
+                    <div class="nameplate"><span>JOHN SCHMUTZ</span></div>
+                    <div class="nameplate"><span>CHUCK GRAINGER</span></div>
+                    <div class="nameplate"><span>GEORGE BRYDON</span></div>
+                    <div class="nameplate"><span>KATHY BURNS</span></div>
+                    <div class="nameplate"><span>MARK DELOYDE</span></div>
+                    <div class="nameplate"><span>DENNIS MCKEEGAN</span></div>
+                    <div class="nameplate"><span>DOUG CHAPMAN</span></div>
+
+                </div>
+
+            </article>
+
+            <!-- =============================================
+                 50 YEAR HONOURARY MEMBERS
+            ============================================== -->
+
+            <article class="top-card">
+
+                <div class="card-screw bl"></div>
+                <div class="card-screw br"></div>
+
+                <div class="member-card-heading">
+                    <p class="member-card-kicker">
+                        CELEBRATING LONG-STANDING MEMBERS
+                    </p>
+
+                    <h2 class="members-title">
+                        50 Year Honourary Members
+                    </h2>
+
+                    <div class="member-card-rule"></div>
+                </div>
+
+                <div class="nameplate-list">
+
+                    <div class="nameplate"><span>WALTER BOUFFORD</span></div>
+                    <div class="nameplate"><span>STEVE COX</span></div>
+                    <div class="nameplate"><span>BOB GRAY</span></div>
+                    <div class="nameplate"><span>LEN KALBOL</span></div>
+                    <div class="nameplate"><span>CLARENCE MCVITTIE</span></div>
+                    <div class="nameplate"><span>DANNY O'NEIL</span></div>
+                    <div class="nameplate"><span>MIKE JOHNSON</span></div>
+                    <div class="nameplate"><span>GEORGE HORVATH</span></div>
+                    <div class="nameplate"><span>RAY CHABOT</span></div>
+                    <div class="nameplate"><span>HARVEY DEMERS</span></div>
+                    <div class="nameplate"><span>TOM HOFFMAN</span></div>
+                    <div class="nameplate"><span>RICK MAHONEY</span></div>
+                    <div class="nameplate"><span>JIM MELOCHE</span></div>
+                    <div class="nameplate"><span>BOB PYNE</span></div>
+                    <div class="nameplate"><span>HENRY SZARAN</span></div>
+                    <div class="nameplate"><span>JOHN TEHAN</span></div>
+                    <div class="nameplate"><span>JAMES COGLIATI</span></div>
+                    <div class="nameplate"><span>GARY FATHERS</span></div>
+                    <div class="nameplate"><span>RON MASSE</span></div>
+                    <div class="nameplate"><span>DOUG MCCAULEY</span></div>
+                    <div class="nameplate"><span>LARRY MIEHLS</span></div>
+                    <div class="nameplate"><span>JAROD NICHOL</span></div>
+                    <div class="nameplate"><span>NORM WALKER</span></div>
+
+                </div>
+
+            </article>
+
         </div>
+        <!-- END MEMBERS GRID -->
 
-        <!-- ⭐ LIFE MEMBERS -->
-        <div class="top-card">
-
-            <!-- Bottom screws added -->
-            <div class="card-screw bl"></div>
-            <div class="card-screw br"></div>
-
-            <h3 class="members-title">Life Members</h3>
-
-            <div class="nameplate-list">
-
-                <div class="nameplate"><span>ART BELANGER</span></div>
-                <div class="nameplate"><span>LARRY LENG</span></div>
-                <div class="nameplate"><span>RON MASSE</span></div>
-                <div class="nameplate"><span>MIKE MIEHLS</span></div>
-                <div class="nameplate"><span>MARK REAUME</span></div>
-                <div class="nameplate"><span>GREG ROSSYAN</span></div>
-                <div class="nameplate"><span>JOHN SCHMUTZ</span></div>
-                <div class="nameplate"><span>CHUCK GRAINGER</span></div>
-                <div class="nameplate"><span>GEORGE BRYDON</span></div>
-                <div class="nameplate"><span>KATHY BURNS</span></div>
-                <div class="nameplate"><span>MARK DELOYDE</span></div>
-                <div class="nameplate"><span>DENNIS MCKEEGAN</span></div>
-                <div class="nameplate"><span>DOUG CHAPMAN</span></div>
-
-            </div>
-        </div>
-
-        <!-- ⭐ 50 YEAR HONOURARY -->
-        <div class="top-card">
-
-            <!-- Bottom screws added -->
-            <div class="card-screw bl"></div>
-            <div class="card-screw br"></div>
-
-            <h3 class="members-title">50 Year Honourary Members</h3>
-
-            <div class="nameplate-list">
-
-                <div class="nameplate"><span>WALTER BOUFFORD</span></div>
-                <div class="nameplate"><span>STEVE COX</span></div>
-                <div class="nameplate"><span>BOB GRAY</span></div>
-                <div class="nameplate"><span>LEN KALBOL</span></div>
-                <div class="nameplate"><span>CLARENCE MCVITTIE</span></div>
-                <div class="nameplate"><span>DANNY O'NEIL</span></div>
-                <div class="nameplate"><span>MIKE JOHNSON</span></div>
-                <div class="nameplate"><span>GEORGE HORVATH</span></div>
-                <div class="nameplate"><span>RAY CHABOT</span></div>
-                <div class="nameplate"><span>HARVEY DEMERS</span></div>
-                <div class="nameplate"><span>TOM HOFFMAN</span></div>
-                <div class="nameplate"><span>RICK MAHONEY</span></div>
-                <div class="nameplate"><span>JIM MELOCHE</span></div>
-                <div class="nameplate"><span>BOB PYNE</span></div>
-                <div class="nameplate"><span>HENRY SZARAN</span></div>
-                <div class="nameplate"><span>JOHN TEHAN</span></div>
-                <div class="nameplate"><span>JAMES COGLIATI</span></div>
-                <div class="nameplate"><span>GARY FATHERS</span></div>
-                <div class="nameplate"><span>RON MASSE</span></div>
-                <div class="nameplate"><span>DOUG MCCAULEY</span></div>
-                <div class="nameplate"><span>LARRY MIEHLS</span></div>
-                <div class="nameplate"><span>JAROD NICHOL</span></div>
-                <div class="nameplate"><span>NORM WALKER</span></div>
-
-            </div>
-        </div>
-
-    </div>
-
-</section>
+    </section>
+    <!-- END MEMBERS SECTION -->
 
 </main>
 
