@@ -1,5 +1,22 @@
 /* =========================================================
-   1. GLOBAL RESET AND BASE STYLES
+   WINDSOR SPORTSMEN'S CLUB
+   MEMBERS PAGE — WOOD & BRASS HERITAGE DESIGN
+
+   Fonts:
+   Headings: Roboto Slab
+   Body: DM Sans
+
+   Colours:
+   Forest Green: #102719
+   Dark Green:   #0b1b13
+   Cream:        #f7f0e4
+   Gold:         #c4a15b
+   Burgundy:     #651e19
+========================================================= */
+
+
+/* =========================================================
+   1. PAGE RESET & BASE STYLES
 ========================================================= */
 
 *,
@@ -8,224 +25,64 @@
     box-sizing: border-box;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-}
-
 html {
     scroll-behavior: smooth;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: #222;
-    background-color: transparent;
-}
-
-main {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 16px 40px;
-}
-
-/* =========================================================
-   2. MEMBERS PAGE WOOD BACKGROUND
-========================================================= */
-
-.members-bg {
-    position: relative;
-    z-index: 0;
+body.members-bg {
     min-height: 100vh;
+    margin: 0;
+
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.6;
+    color: #f7f0e4;
 
     background:
+        linear-gradient(
+            rgba(7, 15, 10, 0.28),
+            rgba(7, 15, 10, 0.38)
+        ),
         url("../images/members-background.jpg")
         center center / cover no-repeat fixed;
 }
 
-.members-bg::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-
-    background: rgba(255, 255, 255, 0.25);
-
-    pointer-events: none;
-}
-
-/* =========================================================
-   3. NAVIGATION — DESKTOP
-========================================================= */
-
-header {
-    position: relative;
-    z-index: 9998;
-}
-
-.main-nav {
-    position: fixed !important;
-    top: 0;
-    left: 0;
+#members-page {
     width: 100%;
-    z-index: 9999 !important;
+    max-width: 1300px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 10px 0;
-    background-color: #1a1a1a;
-    border-bottom: none;
+    margin: 0 auto;
+    padding: 160px 20px 55px;
 }
 
-.nav-spacer {
-    display: none;
-}
-
-.logo {
-    flex-shrink: 0;
-}
-
-.logo img {
-    display: block;
-    width: auto;
-    height: 110px;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-
-    padding-right: 20px;
-    list-style: none;
-}
-
-.nav-links li {
-    position: relative;
-}
-
-.nav-links a {
-    display: inline-block;
-    padding: 10px 14px;
-
-    color: #fff;
-    font-size: 1.2rem;
-    font-weight: 600;
-    line-height: 1.35;
-    text-decoration: none;
-    white-space: nowrap;
-
-    border-radius: 4px;
-
-    transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        transform 0.2s ease;
-}
-
-.nav-links > li > a:hover {
-    background-color: #333 !important;
-    color: #fff !important;
-    box-shadow: none;
-    transform: translateY(-2px);
+#members-page h1,
+#members-page h2,
+#members-page h3 {
+    font-family: "Roboto Slab", Georgia, serif;
 }
 
 /* =========================================================
-   4. NAVIGATION DROPDOWN MENUS
+   2. COLOUR & DECORATIVE VARIABLES
 ========================================================= */
 
-.dropdown {
-    position: relative;
-}
-
-.dropdown-menu,
-.submenu-right {
-    position: absolute;
-    z-index: 99999;
-
-    display: none;
-    min-width: 220px;
-    padding: 8px 0;
-
-    list-style: none;
-    background: #1a1a1a !important;
-    border: none !important;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
-}
-
-.dropdown-menu {
-    top: 100%;
-    left: 0;
-}
-
-.dropdown:hover > .dropdown-menu,
-.dropdown-sub:hover > .submenu-right {
-    display: block;
-}
-
-.dropdown-menu a,
-.submenu-right a {
-    display: block;
-    padding: 10px 18px;
-
-    color: #fff !important;
-    font-size: 1.2rem;
-    font-weight: 600;
-    line-height: 1.4;
-    text-decoration: none;
-    white-space: normal;
-
-    transition: background-color 0.2s ease;
-}
-
-.dropdown-menu a:hover,
-.submenu-right a:hover {
-    background-color: #333 !important;
-    color: #fff !important;
-}
-
-.nav-links li.dropdown-sub {
-    position: relative;
-}
-
-.dropdown-sub > a {
-    padding-right: 18px;
-}
-
-.submenu-right {
-    top: 0;
-    left: 100%;
-    min-width: 200px;
-}
-
-.dropdown-sub {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    white-space: nowrap;
-}
-
-.submenu-link,
-.submenu-toggle {
-    display: inline-block;
-}
-
-.submenu-toggle {
-    color: #fff !important;
+#members-page {
+    --members-green: #102719;
+    --members-dark-green: #0b1b13;
+    --members-cream: #f7f0e4;
+    --members-gold: #c4a15b;
+    --members-light-gold: #e6d3a0;
+    --members-burgundy: #651e19;
+    --members-dark-brown: #352014;
 }
 
 /* =========================================================
-   5. CONSERVATION PLEDGE SECTION
+   3. CONSERVATION PLEDGE SECTION
 ========================================================= */
 
 .pledge-block {
     width: 100%;
     max-width: 900px;
-    margin: 60px auto;
+
+    margin: 0 auto 65px;
 }
 
 /* Wood backing */
@@ -233,135 +90,209 @@ header {
 .pledge-wood {
     position: relative;
 
-    padding: 50px;
-    border-radius: 18px;
+    padding: 48px;
+
+    border: 1px solid rgba(230, 211, 160, 0.55);
+    border-radius: 12px;
 
     background:
+        linear-gradient(
+            135deg,
+            rgba(0, 0, 0, 0.10),
+            rgba(0, 0, 0, 0.35)
+        ),
         url("../images/dark-wood.jpg")
-        repeat center;
-
-    background-size: 420px auto;
+        center / 420px auto repeat;
 
     box-shadow:
-        0 14px 30px rgba(0, 0, 0, 0.45),
-        inset 0 2px 4px rgba(255, 255, 255, 0.15),
-        inset 0 -3px 6px rgba(0, 0, 0, 0.35);
+        0 16px 35px rgba(0, 0, 0, 0.55),
+        inset 0 2px 5px rgba(255, 255, 255, 0.12),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.45);
 }
 
-/* Pledge decorative screws */
+/* Pledge brass screws */
 
 .pledge-screw {
     position: absolute;
-    width: 24px;
-    height: 24px;
 
+    width: 23px;
+    height: 23px;
+
+    border: 1px solid #72562c;
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 30% 30%,
-        #f2d7a0 0%,
-        #8a6f3a 50%,
-        #4a3518 100%
-    );
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #f5e5b7 0%,
+            #c4a15b 42%,
+            #80602f 75%,
+            #493419 100%
+        );
 
     box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.4),
-        inset 0 -2px 3px rgba(0, 0, 0, 0.5);
+        inset 0 1px 3px rgba(255, 255, 255, 0.65),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.55),
+        0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.pledge-screw::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 11px;
+    height: 2px;
+
+    background: rgba(67, 46, 20, 0.75);
+
+    transform: translate(-50%, -50%) rotate(-35deg);
 }
 
 .pledge-screw.tl {
-    top: 16px;
-    left: 16px;
+    top: 13px;
+    left: 13px;
 }
 
 .pledge-screw.tr {
-    top: 16px;
-    right: 16px;
+    top: 13px;
+    right: 13px;
 }
 
 .pledge-screw.bl {
-    bottom: 16px;
-    left: 16px;
+    bottom: 13px;
+    left: 13px;
 }
 
 .pledge-screw.br {
-    bottom: 16px;
-    right: 16px;
+    bottom: 13px;
+    right: 13px;
 }
 
-/* Glass panel */
+/* Frosted pledge panel */
 
 .pledge-glass {
-    padding: 40px 35px;
-    border-radius: 16px;
+    position: relative;
 
-    background: rgba(255, 255, 255, 0.22);
+    padding: 38px 40px;
 
-    backdrop-filter: blur(18px) saturate(160%);
-    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(247, 240, 228, 0.55);
+    border-radius: 8px;
 
-    border: 2px solid rgba(255, 255, 255, 0.35);
+    background:
+        linear-gradient(
+            135deg,
+            rgba(16, 39, 25, 0.86),
+            rgba(11, 27, 19, 0.93)
+        );
 
     box-shadow:
-        0 8px 22px rgba(0, 0, 0, 0.35),
-        inset 0 1px 4px rgba(255, 255, 255, 0.5),
-        inset 0 -2px 6px rgba(0, 0, 0, 0.25);
-}
+        0 8px 24px rgba(0, 0, 0, 0.35),
+        inset 0 1px 2px rgba(255, 255, 255, 0.12);
 
-/* Pledge title and text */
-
-.pledge-title,
-.pledge-text {
-    color: #e8c96a;
     text-align: center;
-
-    text-shadow:
-        1px 1px 1px rgba(255, 255, 255, 0.28),
-        -1px -1px 1px rgba(0, 0, 0, 0.50);
 }
+
+/* Pledge introductory text */
+
+.members-kicker {
+    margin: 0 0 12px;
+
+    color: var(--members-gold);
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.5;
+
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Pledge title */
 
 .pledge-title {
-    margin-bottom: 20px;
+    margin: 0 0 17px;
 
-    font-size: 1.9rem;
-    font-weight: 900;
+    color: var(--members-cream);
+
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    font-weight: 700;
     line-height: 1.3;
+    letter-spacing: 1.5px;
+
+    text-align: center;
 }
 
+/* Gold divider */
+
+.members-gold-rule {
+    width: 110px;
+    height: 3px;
+
+    margin: 0 auto 23px;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            var(--members-gold),
+            transparent
+        );
+}
+
+/* Pledge wording */
+
 .pledge-text {
-    font-size: 1.25rem;
-    font-weight: 700;
-    line-height: 1.55;
+    max-width: 730px;
+
+    margin: 0 auto;
+
+    color: #f7f0e4;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.85;
+
+    text-align: center;
 }
 
 /* =========================================================
-   6. MAIN MEMBERS SECTION — WOOD BACKING BOARD
+   4. MAIN MEMBERS WOOD BACKING BOARD
 ========================================================= */
 
 .wood-back-card {
     position: relative;
 
     width: 100%;
-    max-width: 1100px;
+    max-width: 1150px;
 
-    margin: 40px auto;
-    padding: 40px;
+    margin: 0 auto;
+    padding: 48px 45px;
 
-    border-radius: 18px;
+    border: 2px solid rgba(196, 161, 91, 0.7);
+    border-radius: 12px;
 
     background:
+        linear-gradient(
+            135deg,
+            rgba(0, 0, 0, 0.08),
+            rgba(0, 0, 0, 0.30)
+        ),
         url("../images/dark-wood.jpg")
-        repeat center;
-
-    background-size: 400px auto;
+        center / 420px auto repeat;
 
     box-shadow:
-        0 12px 28px rgba(0, 0, 0, 0.45),
-        inset 0 2px 4px rgba(255, 255, 255, 0.15),
-        inset 0 -3px 6px rgba(0, 0, 0, 0.35);
+        0 18px 40px rgba(0, 0, 0, 0.6),
+        inset 0 2px 5px rgba(255, 255, 255, 0.12),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.5);
 }
 
-/* Wood board screws */
+/* Main board screws */
 
 .wood-back-card .wood-screw {
     position: absolute;
@@ -369,62 +300,137 @@ header {
     width: 24px;
     height: 24px;
 
+    border: 1px solid #72562c;
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 30% 30%,
-        #f2d7a0 0%,
-        #8a6f3a 50%,
-        #4a3518 100%
-    );
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #f5e5b7 0%,
+            #c4a15b 42%,
+            #80602f 75%,
+            #493419 100%
+        );
 
     box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.4),
-        inset 0 -2px 3px rgba(0, 0, 0, 0.5);
+        inset 0 1px 3px rgba(255, 255, 255, 0.6),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.5),
+        0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.wood-back-card .wood-screw::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 12px;
+    height: 2px;
+
+    background: rgba(67, 46, 20, 0.75);
+
+    transform: translate(-50%, -50%) rotate(-35deg);
 }
 
 .wood-back-card .wood-screw.tl {
-    top: 16px;
-    left: 16px;
+    top: 15px;
+    left: 15px;
 }
 
 .wood-back-card .wood-screw.tr {
-    top: 16px;
-    right: 16px;
+    top: 15px;
+    right: 15px;
 }
 
 .wood-back-card .wood-screw.bl {
-    bottom: 16px;
-    left: 16px;
+    bottom: 15px;
+    left: 15px;
 }
 
 .wood-back-card .wood-screw.br {
-    bottom: 16px;
-    right: 16px;
+    bottom: 15px;
+    right: 15px;
 }
 
 /* =========================================================
-   7. MAIN "MEMBERS" SECTION TITLE
+   5. MAIN MEMBERS HEADING
 ========================================================= */
 
-.wood-back-card > .section-title {
-    margin: 0 0 20px;
+.members-section-heading {
+    margin: 0 auto 40px;
 
-    color: #e8c96a !important;
-
-    font-size: 2rem;
-    font-weight: 800;
-    line-height: 1.3;
     text-align: center;
-    text-decoration: underline;
+}
+
+.members-section-heading .members-kicker {
+    margin-bottom: 9px;
+}
+
+/* Main MEMBERS title */
+
+.members-section-heading .section-title {
+    margin: 0;
+
+    color: var(--members-cream);
+
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: clamp(2.3rem, 5vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 5px;
+
+    text-align: center;
+    text-transform: uppercase;
 
     text-shadow:
-        1px 1px 1px rgba(255, 255, 255, 0.28),
-        -1px -1px 1px rgba(0, 0, 0, 0.50);
+        2px 3px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Gold line beneath heading */
+
+.members-heading-rule {
+    position: relative;
+
+    width: 180px;
+    height: 3px;
+
+    margin: 18px auto 0;
+
+    background: var(--members-gold);
+
+    box-shadow:
+        0 1px 5px rgba(0, 0, 0, 0.45);
+}
+
+.members-heading-rule::before,
+.members-heading-rule::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width: 8px;
+    height: 8px;
+
+    border: 1px solid var(--members-light-gold);
+    border-radius: 50%;
+
+    background: var(--members-gold);
+
+    transform: translateY(-50%);
+}
+
+.members-heading-rule::before {
+    left: -12px;
+}
+
+.members-heading-rule::after {
+    right: -12px;
 }
 
 /* =========================================================
-   8. MEMBERS GRID
+   6. MEMBERS GRID
 ========================================================= */
 
 .members-grid {
@@ -432,108 +438,124 @@ header {
 
     grid-template-columns: repeat(2, minmax(0, 1fr));
 
-    gap: 45px;
-    margin-top: 20px;
+    align-items: start;
+
+    gap: 38px;
+    margin-top: 25px;
 }
 
 /* =========================================================
-   9. GOLD MEMBER CARDS
+   7. INDIVIDUAL WOOD & BRASS MEMBER PLAQUES
 ========================================================= */
 
 .top-card {
     position: relative;
+
     min-width: 0;
+    padding: 38px 30px;
 
-    padding: 40px 35px;
-    border-radius: 14px;
+    overflow: hidden;
 
-    background-image:
+    border: 5px solid #8c6b35;
+    border-radius: 8px;
+
+    background:
         linear-gradient(
-            135deg,
-            rgba(255, 255, 255, 0.35) 0%,
-            rgba(255, 255, 255, 0.10) 15%,
-            rgba(203, 183, 122, 1) 50%,
-            rgba(180, 160, 100, 0.85) 85%,
-            rgba(255, 255, 255, 0.25) 100%
+            145deg,
+            rgba(255, 255, 255, 0.08),
+            transparent 25%,
+            rgba(0, 0, 0, 0.12) 100%
         ),
-        linear-gradient(
-            135deg,
-            #e8d8a8 0%,
-            #dccb93 40%,
-            #cbb77a 100%
-        ),
-        url("data:image/svg+xml;utf8,\
-<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'>\
-<filter id='n'>\
-<feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/>\
-</filter>\
-<rect width='100' height='100' filter='url(%23n)' opacity='0.08'/>\
-</svg>");
-
-    background-blend-mode: overlay;
+        url("../images/dark-wood.jpg")
+        center / 350px auto repeat;
 
     box-shadow:
-        0 0 22px rgba(255, 255, 200, 0.35),
-        0 10px 26px rgba(0, 0, 0, 0.40),
-        inset 0 2px 6px rgba(255, 255, 255, 0.45),
-        inset 0 -3px 8px rgba(0, 0, 0, 0.28);
+        0 9px 22px rgba(0, 0, 0, 0.5),
+        inset 0 0 0 2px rgba(241, 215, 163, 0.3),
+        inset 0 3px 6px rgba(255, 255, 255, 0.08),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.5);
 }
 
-/* Top decorative screws */
+/* Inner brass border */
 
-.top-card::before,
+.top-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 7px;
+
+    border: 1px solid rgba(230, 211, 160, 0.45);
+
+    pointer-events: none;
+}
+
+/* Top brass screws */
+
 .top-card::after {
     content: "";
 
     position: absolute;
-
-    width: 20px;
-    height: 20px;
-
-    border-radius: 50%;
-
-    background: radial-gradient(
-        circle at 30% 30%,
-        #fff 0%,
-        #c0a86a 40%,
-        #8a6f3a 100%
-    );
-
-    box-shadow:
-        inset 0 1px 3px rgba(255, 255, 255, 0.6),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.4);
-}
-
-.top-card::before {
-    top: 12px;
-    left: 12px;
-}
-
-.top-card::after {
     top: 12px;
     right: 12px;
+
+    width: 17px;
+    height: 17px;
+
+    border: 1px solid #72562c;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #f5e5b7,
+            #c4a15b 48%,
+            #725126 100%
+        );
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.6),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.5);
 }
 
-/* Bottom decorative screws */
+/* Bottom card screws */
 
 .top-card .card-screw {
     position: absolute;
 
-    width: 20px;
-    height: 20px;
+    z-index: 2;
 
+    width: 17px;
+    height: 17px;
+
+    border: 1px solid #72562c;
     border-radius: 50%;
 
-    background: radial-gradient(
-        circle at 30% 30%,
-        #fff 0%,
-        #c0a86a 40%,
-        #8a6f3a 100%
-    );
+    background:
+        radial-gradient(
+            circle at 30% 30%,
+            #f5e5b7,
+            #c4a15b 48%,
+            #725126 100%
+        );
 
     box-shadow:
-        inset 0 1px 3px rgba(255, 255, 255, 0.6),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.4);
+        inset 0 1px 2px rgba(255, 255, 255, 0.6),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.5);
+}
+
+.top-card .card-screw::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 9px;
+    height: 2px;
+
+    background: rgba(67, 46, 20, 0.8);
+
+    transform: translate(-50%, -50%) rotate(-35deg);
 }
 
 .top-card .card-screw.bl {
@@ -547,39 +569,112 @@ header {
 }
 
 /* =========================================================
-   10. MEMBER CARD TITLES
+   8. MEMBER PLAQUE HEADINGS
 ========================================================= */
 
-.members-title {
+.member-card-heading {
+    position: relative;
+    z-index: 1;
+
     margin-bottom: 25px;
+    padding: 16px 12px 14px;
 
-    color: #3a1f0a;
+    border: 1px solid #80602f;
+    border-radius: 4px;
 
-    font-size: 1.7rem;
-    font-weight: 900;
-    line-height: 1.3;
-    letter-spacing: 0.03em;
+    background:
+        linear-gradient(
+            135deg,
+            #f1dfac 0%,
+            #d8bd7c 38%,
+            #c4a15b 70%,
+            #ead9a9 100%
+        );
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.65),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.2);
+
+    text-align: center;
+}
+
+/* Small text above card title */
+
+.member-card-kicker {
+    margin: 0 0 6px;
+
+    color: #59401f;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.65rem;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 1.8px;
+
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Card titles */
+
+.members-title {
+    margin: 0;
+
+    color: #352014;
+
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: 0.4px;
+
     text-align: center;
     text-transform: uppercase;
 
     text-shadow:
-        1px 1px 1px rgba(255, 255, 255, 0.30),
-        -1px -1px 1px rgba(0, 0, 0, 0.40);
+        0 1px 1px rgba(255, 255, 255, 0.45);
 }
 
-.members-subtitle {
-    margin: 18px 0 8px;
+/* Decorative line under plaque title */
 
-    color: #3a1f0a;
+.member-card-rule {
+    width: 65px;
+    height: 2px;
 
-    font-size: 1.15rem;
-    font-weight: 900;
-    text-align: center;
-    text-transform: uppercase;
+    margin: 10px auto 0;
+
+    background: #705025;
 }
 
 /* =========================================================
-   11. MEMBER NAMEPLATES
+   9. DIRECTORS YEAR HEADINGS
+========================================================= */
+
+.members-subtitle {
+    position: relative;
+
+    margin: 25px 0 12px;
+    padding: 8px 10px;
+
+    color: var(--members-cream);
+
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(196, 161, 91, 0.7);
+    border-bottom: 1px solid rgba(196, 161, 91, 0.7);
+
+    background: rgba(11, 27, 19, 0.82);
+}
+
+/* =========================================================
+   10. INDIVIDUAL MEMBER NAMEPLATES
 ========================================================= */
 
 .nameplate-list {
@@ -587,9 +682,11 @@ header {
     flex-direction: column;
     align-items: stretch;
 
-    gap: 14px;
-    margin-top: 10px;
+    gap: 11px;
+    margin-top: 12px;
 }
+
+/* Gold nameplate */
 
 .nameplate {
     position: relative;
@@ -599,228 +696,117 @@ header {
     justify-content: center;
 
     min-width: 0;
-    padding: 7px 10px;
+    min-height: 39px;
 
-    border-radius: 6px;
+    padding: 8px 12px;
 
-    background: linear-gradient(
-        135deg,
-        #f7e7a3 0%,
-        #e6d28c 40%,
-        #d4bd75 100%
-    );
+    border: 1px solid #96733b;
+    border-radius: 3px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4e4b2 0%,
+            #e4ce91 25%,
+            #c4a15b 60%,
+            #ead8a2 100%
+        );
 
     box-shadow:
-        0 3px 8px rgba(0, 0, 0, 0.25),
-        inset 0 1px 2px rgba(255, 255, 255, 0.4),
-        inset 0 -2px 3px rgba(0, 0, 0, 0.25);
+        0 3px 7px rgba(0, 0, 0, 0.35),
+        inset 0 1px 3px rgba(255, 255, 255, 0.65),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
+
+/* Small decorative nameplate details */
+
+.nameplate::before,
+.nameplate::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width: 5px;
+    height: 5px;
+
+    border: 1px solid rgba(83, 57, 24, 0.7);
+    border-radius: 50%;
+
+    background: #8d6b36;
+
+    transform: translateY(-50%);
+}
+
+.nameplate::before {
+    left: 6px;
+}
+
+.nameplate::after {
+    right: 6px;
+}
+
+/* Member names */
 
 .nameplate span {
-    color: #3a1f0a;
+    display: block;
 
-    font-size: 1.05rem;
+    max-width: 100%;
+
+    color: #352014;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.91rem;
     font-weight: 800;
     line-height: 1.45;
+    letter-spacing: 0.45px;
+
     text-align: center;
     overflow-wrap: anywhere;
-
-    text-shadow:
-        1px 1px 1px rgba(255, 255, 255, 0.30),
-        -1px -1px 1px rgba(0, 0, 0, 0.40);
 }
 
-/* Hide any older nameplate screw elements */
 
-.nameplate .screw {
-    display: none !important;
+/* Subtle hover effect */
+
+@media (hover: hover) {
+
+    .nameplate:hover {
+        transform: translateY(-2px);
+
+        box-shadow:
+            0 6px 12px rgba(0, 0, 0, 0.4),
+            inset 0 1px 3px rgba(255, 255, 255, 0.7);
+    }
 }
 
 /* =========================================================
-   12. NAVIGATION — TABLETS
+   11. TABLET LAYOUT
 ========================================================= */
 
 @media (max-width: 992px) {
 
-    .main-nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 10px 16px;
+    #members-page {
+        padding: 150px 18px 45px;
     }
-
-    .logo img {
-        height: 70px;
-        margin-bottom: 8px;
-    }
-
-    .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-        padding-right: 0;
-    }
-}
-
-/* =========================================================
-   13. MOBILE NAVIGATION
-========================================================= */
-
-@media (max-width: 768px) {
-
-    .main-nav {
-        flex-direction: column;
-        align-items: center;
-        justify-content: center !important;
-        gap: 10px;
-
-        padding: 12px 8px !important;
-    }
-
-    .logo {
-        order: 1;
-        width: 100%;
-        text-align: center;
-    }
-
-    .logo img {
-        width: auto;
-        height: 76px;
-        margin: 0 auto;
-    }
-
-    .nav-spacer {
-        display: none;
-    }
-
-    .nav-links {
-        order: 2;
-
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-
-        gap: 4px;
-        width: 100%;
-        margin: 0;
-        padding: 0;
-    }
-
-    .nav-links > li {
-        flex: 0 0 calc(33.333% - 4px);
-        min-width: 0;
-        text-align: center;
-    }
-
-    .nav-links > li > a {
-        display: inline-block;
-        width: 100%;
-
-        padding: 4px 2px;
-
-        font-size: 1rem;
-        line-height: 1.4;
-        white-space: normal;
-    }
-
-    /* Mobile dropdown menus */
-
-    .dropdown:hover > .dropdown-menu,
-    .dropdown-sub:hover > .submenu-right {
-        display: none !important;
-    }
-
-    .dropdown-menu,
-    .submenu-right {
-        position: absolute !important;
-
-        top: 100%;
-        left: 0 !important;
-
-        width: max-content !important;
-        min-width: 180px;
-        max-width: min(88vw, 320px);
-
-        margin-top: 6px;
-        padding: 8px 0;
-
-        background: #1a1a1a !important;
-        border: 1px solid #444 !important;
-
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-    }
-
-    .dropdown-menu a,
-    .submenu-right a {
-        display: block;
-
-        padding: 9px 14px;
-
-        font-size: 1rem;
-        line-height: 1.4;
-        text-align: left;
-        white-space: normal;
-    }
-
-    /* Supports the .open class toggled by scripts.js */
-
-    .dropdown.open > .dropdown-menu,
-    .dropdown-sub.open > .submenu-right,
-    .nav-links li.dropdown > .dropdown-menu.open {
-        display: block !important;
-    }
-
-    .dropdown-sub {
-        position: relative;
-    }
-
-    .dropdown-sub .submenu-right {
-        top: 0 !important;
-        left: 100% !important;
-
-        width: auto !important;
-        max-width: min(75vw, 240px);
-        margin-top: 0;
-    }
-}
-
-/* =========================================================
-   14. MEMBERS PAGE — TABLET LAYOUT
-========================================================= */
-
-@media (max-width: 900px) {
 
     .pledge-block {
-        width: 100%;
-        margin: 50px auto;
+        max-width: 820px;
+        margin-bottom: 50px;
     }
 
     .pledge-wood {
-        padding: 40px 30px;
-    }
-
-    .pledge-glass {
-        padding: 30px 25px;
-    }
-
-    .pledge-title {
-        font-size: 1.5rem !important;
-        line-height: 1.15;
-        text-align: center;
-        white-space: normal !important;
-    }
-
-    .pledge-text {
-        font-size: 1.1rem;
+        padding: 38px;
     }
 
     .wood-back-card {
-        width: 100%;
-        margin: 35px auto;
-        padding: 35px 25px;
+        padding: 42px 30px;
     }
 
     .members-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px;
     }
 
@@ -829,367 +815,305 @@ header {
     }
 
     .members-title {
-        font-size: 1.4rem;
+        font-size: 1.25rem;
     }
 
     .nameplate span {
-        font-size: 0.95rem;
+        font-size: 0.84rem;
     }
 }
 
 /* =========================================================
-   15. MEMBERS PAGE — MOBILE PHONES
+   12. SMALL TABLETS
+========================================================= */
+
+@media (max-width: 768px) {
+
+    #members-page {
+        padding-top: 155px;
+    }
+
+    .members-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .wood-back-card {
+        padding: 38px 22px;
+    }
+
+    .top-card {
+        padding: 32px 16px;
+    }
+
+    .member-card-heading {
+        padding: 14px 8px;
+    }
+
+    .members-title {
+        font-size: 1.12rem;
+    }
+
+    .member-card-kicker {
+        font-size: 0.58rem;
+        letter-spacing: 1.2px;
+    }
+
+    .nameplate {
+        padding: 8px 10px;
+    }
+
+    .nameplate span {
+        font-size: 0.78rem;
+    }
+}
+
+/* =========================================================
+   13. MOBILE PHONES
 ========================================================= */
 
 @media (max-width: 600px) {
 
-    main {
-        padding-right: 10px;
-        padding-left: 10px;
-        padding-bottom: 25px;
+    body.members-bg {
+        background-attachment: scroll;
     }
 
-    /* Pledge section */
+    #members-page {
+        padding: 155px 10px 35px;
+    }
+
+    /* Conservation pledge */
 
     .pledge-block {
-        margin: 35px auto;
+        margin-bottom: 35px;
     }
 
     .pledge-wood {
-        padding: 32px 14px;
-        border-radius: 14px;
+        padding: 30px 14px;
+
+        border-radius: 9px;
     }
 
     .pledge-screw {
-        width: 18px;
-        height: 18px;
+        width: 17px;
+        height: 17px;
+    }
+
+    .pledge-screw::after {
+        width: 8px;
     }
 
     .pledge-screw.tl {
-        top: 10px;
-        left: 10px;
+        top: 9px;
+        left: 9px;
     }
 
     .pledge-screw.tr {
-        top: 10px;
-        right: 10px;
+        top: 9px;
+        right: 9px;
     }
 
     .pledge-screw.bl {
-        bottom: 10px;
-        left: 10px;
+        bottom: 9px;
+        left: 9px;
     }
 
     .pledge-screw.br {
-        bottom: 10px;
-        right: 10px;
+        bottom: 9px;
+        right: 9px;
     }
 
     .pledge-glass {
         padding: 25px 15px;
-        border-radius: 12px;
     }
 
     .pledge-title {
-        font-size: 1.4rem !important;
-        line-height: 1.2;
-        margin-bottom: 15px;
+        font-size: 1.45rem;
     }
 
     .pledge-text {
-        font-size: 1rem;
-        line-height: 1.6;
+        font-size: 0.95rem;
+        line-height: 1.75;
     }
 
-    /* Members wood board */
+    .members-kicker {
+        font-size: 0.64rem;
+        letter-spacing: 1.8px;
+    }
+
+    /* Main members backing board */
 
     .wood-back-card {
-        margin: 25px auto;
-        padding: 30px 12px;
-        border-radius: 14px;
+        padding: 34px 12px;
+
+        border-radius: 9px;
     }
 
     .wood-back-card .wood-screw {
-        width: 18px;
-        height: 18px;
+        width: 17px;
+        height: 17px;
     }
 
     .wood-back-card .wood-screw.tl {
-        top: 10px;
-        left: 10px;
+        top: 9px;
+        left: 9px;
     }
 
     .wood-back-card .wood-screw.tr {
-        top: 10px;
-        right: 10px;
+        top: 9px;
+        right: 9px;
     }
 
     .wood-back-card .wood-screw.bl {
-        bottom: 10px;
-        left: 10px;
+        bottom: 9px;
+        left: 9px;
     }
 
     .wood-back-card .wood-screw.br {
-        bottom: 10px;
-        right: 10px;
+        bottom: 9px;
+        right: 9px;
     }
 
-    .wood-back-card > .section-title {
-        margin-bottom: 15px;
-        font-size: 1.8rem;
+    /* Main heading */
+
+    .members-section-heading {
+        margin-bottom: 28px;
     }
 
-    /* Stack member cards */
+    .members-section-heading .section-title {
+        font-size: 2.15rem;
+        letter-spacing: 3px;
+    }
+
+    .members-heading-rule {
+        width: 125px;
+    }
+
+    /* Stack plaques vertically */
 
     .members-grid {
         grid-template-columns: minmax(0, 1fr);
-        gap: 25px;
+
+        gap: 27px;
         margin-top: 15px;
     }
 
+    /* Individual plaques */
+
     .top-card {
-        padding: 32px 15px;
-        border-radius: 12px;
+        padding: 34px 17px;
+
+        border-width: 4px;
     }
 
-    .top-card::before,
     .top-card::after,
     .top-card .card-screw {
-        width: 16px;
-        height: 16px;
-    }
-
-    .top-card::before {
-        top: 8px;
-        left: 8px;
+        width: 15px;
+        height: 15px;
     }
 
     .top-card::after {
-        top: 8px;
-        right: 8px;
+        top: 9px;
+        right: 9px;
     }
 
     .top-card .card-screw.bl {
-        bottom: 8px;
-        left: 8px;
+        bottom: 9px;
+        left: 9px;
     }
 
     .top-card .card-screw.br {
-        bottom: 8px;
-        right: 8px;
+        bottom: 9px;
+        right: 9px;
+    }
+
+
+    /* Card headings */
+
+    .member-card-heading {
+        margin-bottom: 22px;
+        padding: 14px 12px;
     }
 
     .members-title {
-        margin-bottom: 20px;
-        font-size: 1.4rem;
+        font-size: 1.25rem;
     }
 
-    .members-subtitle {
-        margin-top: 16px;
-        font-size: 1.05rem;
+    .member-card-kicker {
+        font-size: 0.62rem;
     }
+
+
+    /* Member nameplates */
 
     .nameplate-list {
         gap: 10px;
     }
 
     .nameplate {
-        width: 100%;
-        padding: 7px 8px;
+        min-height: 38px;
+        padding: 8px 12px;
     }
 
     .nameplate span {
-        font-size: 0.95rem;
+        font-size: 0.88rem;
+    }
+
+    .members-subtitle {
+        margin-top: 22px;
+        font-size: 1rem;
     }
 }
 
 /* =========================================================
-   16. FOOTER — MAIN STYLING
+   14. VERY SMALL PHONES
 ========================================================= */
 
-.footer {
-    width: 100%;
-    margin: 0;
-    padding: 0;
+@media (max-width: 380px) {
 
-    background: #102719;
-    color: #f7f0e4;
+    #members-page {
+        padding-right: 7px;
+        padding-left: 7px;
+    }
 
-    font-family: Arial, Helvetica, sans-serif;
-}
+    .wood-back-card {
+        padding-right: 9px;
+        padding-left: 9px;
+    }
 
-.footer *,
-.footer *::before,
-.footer *::after {
-    box-sizing: border-box;
-}
+    .top-card {
+        padding-right: 13px;
+        padding-left: 13px;
+    }
 
-.footer-container {
-    display: grid;
-    grid-template-columns: 1.4fr 0.8fr 0.9fr 1fr;
-    align-items: start;
+    .members-section-heading .section-title {
+        font-size: 1.85rem;
+    }
 
-    gap: 40px;
-    width: 100%;
-    max-width: 1250px;
+    .members-title {
+        font-size: 1.12rem;
+    }
 
-    margin: 0 auto;
-    padding: 55px 35px 45px;
-}
+    .nameplate span {
+        font-size: 0.82rem;
+    }
 
-.footer-column {
-    min-width: 0;
-}
-
-.footer-column h3 {
-    margin: 0 0 25px;
-    padding-bottom: 12px;
-
-    color: #c6a568;
-    font-size: 17px;
-    font-weight: 700;
-    line-height: 1.5;
-    letter-spacing: 1.5px;
-
-    border-bottom: 2px solid rgba(198, 165, 104, 0.55);
-}
-
-/* =========================================================
-   17. FOOTER CONTACT DETAILS
-========================================================= */
-
-.footer-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 13px;
-
-    margin-bottom: 19px;
-
-    color: #f7f0e4;
-    font-size: 14px;
-    line-height: 1.8;
-    overflow-wrap: anywhere;
-}
-
-.footer-item i {
-    flex: 0 0 20px;
-    width: 20px;
-    min-width: 20px;
-
-    margin-top: 4px;
-
-    color: #c6a568;
-    font-size: 17px;
-    text-align: center;
-}
-
-/* =========================================================
-   18. FOOTER TEXT AND LINKS
-========================================================= */
-
-.footer-column p {
-    margin: 0 0 10px;
-
-    color: #f7f0e4;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.footer-column ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.footer-column ul li {
-    margin-bottom: 13px;
-}
-
-.footer-column a {
-    display: inline-block;
-
-    color: #f7f0e4;
-    font-size: 14px;
-    line-height: 1.6;
-    text-decoration: none;
-
-    transition:
-        color 0.25s ease,
-        transform 0.25s ease;
-}
-
-.footer-column a:hover {
-    color: #c6a568;
-    transform: translateX(4px);
-}
-
-/* =========================================================
-   19. FOOTER COPYRIGHT BAR
-========================================================= */
-
-.footer-bottom {
-    width: 100%;
-    padding: 20px 15px;
-
-    background: #07180f;
-    color: #cfc7b8;
-
-    border-top: 1px solid rgba(198, 165, 104, 0.35);
-
-    font-size: 13px;
-    line-height: 1.7;
-    text-align: center;
-}
-
-/* =========================================================
-   20. FOOTER — TABLETS
-========================================================= */
-
-@media (max-width: 950px) {
-
-    .footer-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 40px 35px;
-        padding: 45px 30px 35px;
+    .pledge-text {
+        font-size: 0.9rem;
     }
 }
 
 /* =========================================================
-   21. FOOTER — MOBILE PHONES
+   15. ACCESSIBILITY & REDUCED MOTION
 ========================================================= */
 
-@media (max-width: 550px) {
+@media (prefers-reduced-motion: reduce) {
 
-    .footer-container {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 30px;
-        padding: 35px 24px 30px;
-    }
-
-    .footer-column h3 {
-        margin-bottom: 18px;
-        font-size: 16px;
-    }
-
-    .footer-item {
-        gap: 12px;
-        margin-bottom: 15px;
-        font-size: 14px;
-    }
-
-    .footer-column p,
-    .footer-column a {
-        font-size: 14px;
-    }
-
-    .footer-column ul li {
-        margin-bottom: 10px;
-    }
-
-    .footer-bottom {
-        padding: 18px 15px;
-        font-size: 12px;
+    #members-page *,
+    #members-page *::before,
+    #members-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
