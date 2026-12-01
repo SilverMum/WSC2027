@@ -138,10 +138,9 @@ body.members-bg {
 
 .maple-leaf {
     display: block;
-    width: 64px;
-    height: 64px;
-    color: #d9bd7c;
-    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
+    width: 72px;
+    height: 72px;
+    filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.35));
 }
 
 .conservation-content {
